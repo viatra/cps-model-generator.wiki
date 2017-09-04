@@ -4,7 +4,7 @@ You also need to install M2E, YAKINDU Statechart Tools and CPS Metamodel.
 
 **Install CPS Metamodel:**
 <p>
-VIATRA CPS - https://hudson.eclipse.org/viatra/job/viatra-examples-cps/lastSuccessfulBuild/artifact/cps/releng/org.eclipse.viatra.examples.cps.update/target/repository/
+CPS - https://hudson.eclipse.org/viatra/job/viatra-examples-cps/lastSuccessfulBuild/artifact/cps/releng/org.eclipse.viatra.examples.cps.update/target/repository/
 
 
 **Install VIATRA Query Test Framework Developer Resources:**
