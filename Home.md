@@ -1,3 +1,16 @@
+## Installation guide:
+Follow the README.md in https://github.com/viatra/VIATRA-Generator and set up your workspace.
+You also need to install M2E, YAKINDU Statechart Tools and CPS Metamodel. 
+
+**Install CPS Metamodel:**
+<p>
+https://hudson.eclipse.org/viatra/job/viatra-examples-cps/lastSuccessfulBuild/artifact/cps/releng/org.eclipse.viatra.examples.cps.update/target/repository/
+
+
+**Install VIATRA Query Test Framework Developer Resources:**
+<p>
+VIATRA - https://hudson.eclipse.org/viatra/job/viatra-master/lastSuccessfulBuild/artifact/releng/org.eclipse.viatra.update/target/repository/
+
 ## Usage of the Pattern Mutator:
 A PatternMutator is instantiated in the Run.xtend class found in src/org/eclipse/viatra/dslreasoner/patternmutator. You can call the _mutate_ method via this instance. _You can find a more in-depth description of the mutate method in its JavaDoc._
 
